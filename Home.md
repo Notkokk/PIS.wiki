@@ -3,4 +3,4 @@ Sequence diagram – диаграмма последовательности, я
 
 В качестве процесса и потоков данных для детализации в формате описания алгоритма с иллюстрацией в виде UML Sequence выбран процесс «Рассчитать стоимость/сроки доставки заказа».
 
-![](https://vk.com/doc142960814_650701702?hash=CjmZ2eViZdtLA8i13UEt2UK50P6ZCYBhmIk797rVFYg&dl=qV5qmz0uIkKxZ2gRBZzLYyyojLUHyd1GjPXskdg9kZo)
+![](https://psv4.userapi.com/c236331/u142960814/docs/d25/39174faf8470/konkov_sequence.png?extra=rxOtGfjLnRqLrN9wUbSsZrDVWAvH5mUJcAwugvxWJOpdr0FuWrJ_SLBeWIf0n4pKLNlhz5A71faY9IofQXJYB4Fk3T-8NgEhNeEkFfh4Dn3n1vO_OkXhYgx1m9JJ0U21rqhIySk79QeDTCN_9KiMQMni5tc)
